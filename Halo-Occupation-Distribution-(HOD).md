@@ -1,0 +1,1 @@
+**Halo Occupation Distribution** or **HOD** is used throughout the application. It is in reference to [this](https://en.wikipedia.org/wiki/Halo_occupation_distribution).
